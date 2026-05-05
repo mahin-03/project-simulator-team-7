@@ -1,0 +1,1 @@
+As a QA Engineer I want to track defect status so that I can monitor fixes System shows updated bug status.
